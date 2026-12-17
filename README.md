@@ -17,7 +17,7 @@ This repository contains the analysis code used to generate and check the main r
 | `cluster_photz_distribution.ipynb` | EAZY photometric-redshift probability distributions for the cluster/lensed sources. |
 | `check_lensmodel_systematics.ipynb` | Lens-model systematic checks, including comparisons among alternative lens models, magnification and time-delay tables, and propagation into light-curve/SED quantities. |
 | `lc_fitting_chemamodel.ipynb` | Repeat light-curve fitting with the Chema/Diego Case2 lens model and comparison against the fiducial Oguri model. |
-| `lc_othersources.ipynb` | Light-curve fitting for other sources used as consistency/control checks. |
+| `lc_othersources.ipynb` | Light curve for other sources used as consistency/control checks. |
 | `check_z6magnification.ipynb` | Redshift and magnification robustness checks, including tests at higher source redshift. |
 | `chi2_grid_data.npz` | Cached chi-square grid used by the light-curve parameter-space plots. |
 
